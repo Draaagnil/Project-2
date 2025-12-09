@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Boîtes alignées</title>
+    <style>
+        body {
+            background: beige;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .box {
+            width: 600px;
+            height: 100px;
+            color: white;
+            line-height: 100px; 
+            font-size: 16px;
+            margin: 10px;
+            display: inline-block;
+            border-radius: 10px; 
+        }
+
+        .top {
+            display: block;
+            margin: 20px auto;
+            background: blue;
+        }
+
+        .row {
+            text-align: center;
+        }
+
+        .box1 { background: red; 
+                height: 700px;
+        }
+
+        .box2 { background: green;
+                width: 500px;
+                height: 600px;
+        }
+        .box3 { background: orange;
+                height: 500px;
+        }
+
+       
+    </style>
+</head>
+
+<body>
+
+    <div class="box top">Boîte 1</div>
+
+    <div class="row">
+        <div class="box box1">Boîte 2</div>
+        <div class="box box2">Boîte 3</div>
+        <div class="box box3">Boîte 4</div>
+    </div>
+
+</body>
+</html>
